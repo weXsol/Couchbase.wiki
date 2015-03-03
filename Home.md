@@ -1,7 +1,8 @@
+# Implemented functions 20150303
+
 ```xquery
 couchbase:close($clusterId as xs:string) as empty()
 ```
-Close and shutdown the Couchbase connection.
 
 ```xquery
 couchbase:connect($connection as xs:string) as xs:string
