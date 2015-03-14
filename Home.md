@@ -2,35 +2,43 @@
 
 ## Manage connections
 
-```xquery
-couchbase:close($clusterId as xs:string) as empty()
-```
+> For the following functions a user must be **DBA** or member of the group **couchebase**.
 
 ```xquery
 couchbase:connect($connection as xs:string) as xs:string
 ```
+Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls.
+
+```xquery
+couchbase:close($clusterId as xs:string) as empty()
+```
+Close and shutdown the Couchbase connection.
 
 ```xquery
 couchbase:list-cluster-ids() as xs:string*
 ```
+Get all Couchbase clusterIds.
 
 ## Bucket operations
 
 ```xquery
-couchbase:list-buckets($clusterId as xs:string, $username as xs:string, 
-$password as xs:string) as xs:string*
-```
-
-```xquery
 couchbase:insert-bucket($clusterId as xs:string, $bucket as xs:string?, 
 $username as xs:string, $password as xs:string, $parameters as map?) 
-as xsb:boolean
+as xs:boolean
 ```
+Create new bucket in database.
 
 ```xquery
 couchbase:remove-bucket($clusterId as xs:string, $bucket as xs:string?, 
 $username as xs:string, $password as xs:string) as xs:boolean
 ```
+Remove bucket from database.
+
+```xquery
+couchbase:list-buckets($clusterId as xs:string, $username as xs:string, 
+$password as xs:string) as xs:string*
+```
+Get names of all buckets.
 
 ## Document operations
 
@@ -38,21 +46,25 @@ $username as xs:string, $password as xs:string) as xs:boolean
 couchbase:get($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string) as xs:string?
 ```
+Retrieve document from bucket.
 
 ```xquery
 couchbase:insert($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string, $payload as xs:string) as empty()
 ```
+Insert JSON formatted document into bucket.
 
 ```xquery
 couchbase:remove($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string) as xs:string?
 ```
+Remove document from bucket.
 
 ```xquery
 couchbase:upsert($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string, $payload as xs:string) as empty()
 ```
+Update document or Insert document when not existent yet in bucket.
 
 ## Query
 
@@ -61,3 +73,4 @@ couchbase:query($clusterId as xs:string, $bucket as xs:string?,
 $design as xs:string, $view as xs:string, $parameters as map?) 
 as xs:string*
 ```
+Execute a [View Query](http://docs.couchbase.com/admin/admin/Views/views-querying.html) in the database.
