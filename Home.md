@@ -58,5 +58,6 @@ $documentName as xs:string, $payload as xs:string) as empty()
 
 ```xquery
 couchbase:query($clusterId as xs:string, $bucket as xs:string?, 
-$design as xs:string, $view as xs:string, $parameters as map?) as xs:string*
+$design as xs:string, $view as xs:string, $parameters as map?) 
+as xs:string*
 ```
