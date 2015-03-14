@@ -23,8 +23,8 @@ $password as xs:string) as xs:string*
 
 ```xquery
 couchbase:insert-bucket($clusterId as xs:string, $bucket as xs:string?, 
-$username as xs:string, $password as xs:string, $parameters as map?) as xs
-:boolean
+$username as xs:string, $password as xs:string, $parameters as map?) 
+as xsb:boolean
 ```
 
 ```xquery
@@ -35,28 +35,28 @@ $username as xs:string, $password as xs:string) as xs:boolean
 ## Document operations
 
 ```xquery
-couchbase:get($clusterId as xs:string, $bucket as xs:string?, $documentName as 
-xs:string) as xs:string?
+couchbase:get($clusterId as xs:string, $bucket as xs:string?, 
+$documentName as xs:string) as xs:string?
 ```
 
 ```xquery
-couchbase:insert($clusterId as xs:string, $bucket as xs:string?, $documentName 
-as xs:string, $payload as xs:string) as empty()
+couchbase:insert($clusterId as xs:string, $bucket as xs:string?, 
+$documentName as xs:string, $payload as xs:string) as empty()
 ```
 
 ```xquery
-couchbase:remove($clusterId as xs:string, $bucket as xs:string?, $documentName 
-as xs:string) as xs:string?
+couchbase:remove($clusterId as xs:string, $bucket as xs:string?, 
+$documentName as xs:string) as xs:string?
 ```
 
 ```xquery
-couchbase:upsert($clusterId as xs:string, $bucket as xs:string?, $documentName 
-as xs:string, $payload as xs:string) as empty()
+couchbase:upsert($clusterId as xs:string, $bucket as xs:string?, 
+$documentName as xs:string, $payload as xs:string) as empty()
 ```
 
 ## Query
 
 ```xquery
-couchbase:query($clusterId as xs:string, $bucket as xs:string?, $design as xs
-:string, $view as xs:string, $parameters as map?) as xs:string*
+couchbase:query($clusterId as xs:string, $bucket as xs:string?, 
+$design as xs:string, $view as xs:string, $parameters as map?) as xs:string*
 ```
