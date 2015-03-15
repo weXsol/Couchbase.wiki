@@ -1,2 +1,1 @@
-# Implemented functions 20150303
-
+See the table of contents on the right side of this page. -->
