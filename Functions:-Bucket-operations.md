@@ -1,5 +1,3 @@
-## Bucket operations
-
 ### insert-bucket 
 
 ```xquery
