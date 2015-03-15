@@ -5,7 +5,7 @@ couchbase:insert-bucket($clusterId as xs:string, $bucket as xs:string?,
 $username as xs:string, $password as xs:string, $parameters as map?) 
 as xs:boolean
 ```
-Create new bucket in database. The supported parameters in the map are defined in the [Java Driver](http://docs.couchbase.com/sdk-api/couchbase-java-client-2.1.1/com/couchbase/client/java/cluster/BucketSettings.html):
+Create new bucket in database. The supported parameters in the map are defined by the setter methods in the [Java Driver](http://docs.couchbase.com/sdk-api/couchbase-java-client-2.1.1/com/couchbase/client/java/cluster/BucketSettings.html):
 
 Parameter | Type | Allowed values
 ----------|--------| -------
