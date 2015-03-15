@@ -1,5 +1,3 @@
-## Document operations
-
 ### get 
 
 ```xquery
