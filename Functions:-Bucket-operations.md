@@ -9,13 +9,13 @@ Create new bucket in database. The supported parameters in the map are defined i
 
 Parameter | Type | Allowed values
 ----------|--------| -------
-enableFlush | boolean
-indexReplicas | boolean
-password | string
-port | int
-quota | int
-replicas | int
-type | string | "couchbase" or "memcached"
+enableFlush | xs:boolean
+indexReplicas | xs:boolean
+password | xs:string
+port | xs:integer
+quota | xs:integer
+replicas | xs:integer
+type | xs:string | "couchbase" or "memcached"
 
 ### remove-bucket
 
