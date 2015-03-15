@@ -28,4 +28,4 @@ Remove document from bucket.
 couchbase:upsert($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string, $payload as xs:string) as empty()
 ```
-Update document or Insert document when not existent yet in bucket.
+Update existing document or insert as new document when not existent yet in bucket.
