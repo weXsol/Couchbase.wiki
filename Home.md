@@ -1,31 +1,6 @@
 # Implemented functions 20150303
 
-## Manage connections
 
-> For the following functions a user must be **DBA** or member of the group **couchebase**.
-
-```xquery
-couchbase:connect($connection as xs:string) as xs:string
-```
-Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls.
-
-For performance reasons, the class `CouchbaseEnvironment` is used, as recommended in the [documentation](http://docs.couchbase.com/developer/java-2.1/managing-connections.html) (paragraph _Sharing Resources_).
-
-The `connection string` URL has the format of `couchbase://<hostname>:<portnr?param1=value1&param2=value2`
-
-The other supported URL schemes are `couchbase`, `couchbases` (SSL secured connections) and `http`.
-
-> The documentation is unclear about supported parameters etc. To be continued.
-
-```xquery
-couchbase:close($clusterId as xs:string) as empty()
-```
-Close and shutdown the Couchbase connection.
-
-```xquery
-couchbase:list-cluster-ids() as xs:string*
-```
-Get all Couchbase clusterIds.
 
 ## Bucket operations
 
