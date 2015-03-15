@@ -1,5 +1,3 @@
-## Manage connections
-
 > For the following functions a user must be **DBA** or member of the group **couchebase**.
 
 ### connect
