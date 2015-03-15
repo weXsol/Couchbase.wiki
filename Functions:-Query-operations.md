@@ -1,5 +1,3 @@
-## Query
-
 ### query 
 
 ```xquery
