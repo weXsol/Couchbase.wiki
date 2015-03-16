@@ -1,6 +1,6 @@
 ## Requirements
 - Java 7 
-- Apacha Ant 
+- Apache Ant 
 - eXist-db 2.2
 
 ## How to build
