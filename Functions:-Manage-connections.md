@@ -14,7 +14,6 @@ The `connection string` URL has the format of `<url scheme>://<hostname>:<portnr
 
 The other supported URL schemes are `couchbase`, `couchbases` (SSL secured connections) and `http`.
 
-> The documentation is unclear about supported parameters etc. To be continued.
 
 ### close
 
