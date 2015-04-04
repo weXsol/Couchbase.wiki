@@ -16,3 +16,4 @@ COBA0017 | DocumentAlreadyExistsException: the document already exists.
 COBA0018 | DocumentDoesNotExistException: the document does not exist.
 COBA0019 | RequestTooBigException: the request content is too big.
 COBA0020 | TranscodingException: the server response could not be decoded.
+COBA0021 | InvalidPasswordException: the password for the bucket does not match.
