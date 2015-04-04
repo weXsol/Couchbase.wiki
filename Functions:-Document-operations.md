@@ -1,5 +1,7 @@
 ### get 
 
+> the functions on this page can use the bucket password when this password is set on the `connect` function.
+
 ```xquery
 couchbase:get($clusterId as xs:string, $bucket as xs:string?, 
 $documentName as xs:string) as xs:string?
