@@ -4,6 +4,7 @@
 
 ```xquery
 couchbase:connect($connection as xs:string) as xs:string
+couchbase:connect($connection as xs:string, $bucketPassword as xs:string) as xs:string
 ```
 Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls.
 
