@@ -29,3 +29,11 @@ Close and shutdown the Couchbase connection.
 couchbase:list-cluster-ids() as xs:string*
 ```
 Get all Couchbase clusterIds.
+
+### couchbase:connection-report()
+
+```xquery
+couchbase:connection-report()
+```
+
+Get report on active connections
