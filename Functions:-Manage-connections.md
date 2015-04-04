@@ -30,10 +30,20 @@ couchbase:list-cluster-ids() as xs:string*
 ```
 Get all Couchbase clusterIds.
 
-### couchbase:connection-report()
+### connection-report
 
 ```xquery
 couchbase:connection-report()
 ```
 
 Get report on active connections
+
+### shutdown
+
+```xquery
+couchbase:shutdown()
+```
+
+Shutdown all connections and the environment.
+
+> note: needs rework
