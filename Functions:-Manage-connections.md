@@ -10,7 +10,7 @@ Connect to Couchbase server. Returns the identifier **clusterId** of the cluster
 
 For performance reasons, the class `CouchbaseEnvironment` is used, as recommended in the [documentation](http://docs.couchbase.com/developer/java-2.1/managing-connections.html) (paragraph _Sharing Resources_).
 
-The `connection string` URL has the format of `couchbase://<hostname>:<portnr?param1=value1&param2=value2`
+The `connection string` URL has the format of `couchbase://<hostname>:<portnr?`
 
 The other supported URL schemes are `couchbase`, `couchbases` (SSL secured connections) and `http`.
 
