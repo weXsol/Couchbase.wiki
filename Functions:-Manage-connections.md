@@ -6,7 +6,7 @@
 couchbase:connect($connection as xs:string) as xs:string
 couchbase:connect($connection as xs:string, $bucketPassword as xs:string) as xs:string
 ```
-Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls.
+Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls. The (not mandatory) password is used for document operations in the buckets.
 
 For performance reasons, the class `CouchbaseEnvironment` is used, as recommended in the [documentation](http://docs.couchbase.com/developer/java-2.1/managing-connections.html) (paragraph _Sharing Resources_).
 
