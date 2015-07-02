@@ -1,3 +1,5 @@
+Using default demo data: list al design documents in `beersample`:
+
 ```xquery
 xquery version "3.0";
 
