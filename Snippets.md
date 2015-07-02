@@ -7,25 +7,16 @@ import module namespace couchbase = "http://exist-db.org/couchbase/db"
                 at "java:org.exist.couchbase.xquery.CouchbaseModule";
 
 let $clusterId := couchbase:connect("couchbase://localhost")
-let $design := couchbase:list-design-documents($clusterId, "beer-sample")
+let $names := couchbase:list-design-documents($clusterId, "beer-sample")
+let $results := for $name in $names return ($name, couchbase:get-design-document($clusterId, "beer-sample", $name))
 let $close := couchbase:close($clusterId)
 
-return $design
+return $results
 ```
 
 returns
 
 ```json
-{
-    "spatial": {},
-    "views": {
-        "brewery_beers": {
-            "map": "function(doc, meta) {\n switch(doc.type) {\n case \"brewery\":\n emit([meta.id]);\n break;\n case \"beer\":\n if (doc.brewery_id) {\n emit([doc.brewery_id, meta.id]);\n }\n break;\n }\n}\n"
-        },
-        "by_location": {
-            "map": "function (doc, meta) {\n if (doc.country, doc.state, doc.city) {\n emit([doc.country, doc.state, doc.city], 1);\n } else if (doc.country, doc.state) {\n emit([doc.country, doc.state], 1);\n } else if (doc.country) {\n emit([doc.country], 1);\n }\n}",
-            "reduce": "_count"
-        }
-    }
-}
+beer
+{"spatial":{},"views":{"brewery_beers":{"map":"function(doc, meta) {\n switch(doc.type) {\n case \"brewery\":\n emit([meta.id]);\n break;\n case \"beer\":\n if (doc.brewery_id) {\n emit([doc.brewery_id, meta.id]);\n }\n break;\n }\n}\n"},"by_location":{"reduce":"_count","map":"function (doc, meta) {\n if (doc.country, doc.state, doc.city) {\n emit([doc.country, doc.state, doc.city], 1);\n } else if (doc.country, doc.state) {\n emit([doc.country, doc.state], 1);\n } else if (doc.country) {\n emit([doc.country], 1);\n }\n}"}}}
 ```
