@@ -9,3 +9,24 @@ couchbase:list-design-documents($clusterId as xs:string,
 couchbase:get-design-document($clusterId as xs:string, 
   $bucketname as xs:string?, $design-document-name  as xs:string) as xs:string
 ```
+
+```xquery
+couchbase:upsert-design-document($clusterId as xs:string, 
+  $bucketname as xs:string?, $design-document-name  as xs:string, 
+  $designdoc as xs:string) as xs:string
+```
+
+```xquery
+couchbase:insert-design-document($clusterId as xs:string, 
+  $bucketname as xs:string?, $design-document-name  as xs:string, 
+  $designdoc as xs:string) as xs:string
+```
+
+example design document:
+```json
+{
+ "views": {
+ "byloc": {
+ "map": "function (doc, meta) { if (meta.type == \"json\") { emit(doc.city, doc.sales);  } else { emit([\"blob\"]);  } }"
+ } } }
+```
