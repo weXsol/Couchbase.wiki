@@ -9,6 +9,11 @@ couchbase:get-design-document($clusterId as xs:string,
 ```
 
 ```xquery
+couchbase:delete-design-document($clusterId as xs:string, 
+  $bucketname as xs:string?, $design-document-name  as xs:string) as xs:boolean
+```
+
+```xquery
 couchbase:upsert-design-document($clusterId as xs:string, 
   $bucketname as xs:string?, $design-document-name  as xs:string, 
   $designdoc as xs:string) as xs:string
