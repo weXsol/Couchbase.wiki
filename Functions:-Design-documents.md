@@ -29,4 +29,4 @@ example design document:
  } } }
 ```
 
-for an example read the [unit test](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/designdocuments.xql)
+For an example se the [unit tests](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/designdocuments.xql)
