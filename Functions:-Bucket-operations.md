@@ -33,5 +33,5 @@ $password as xs:string) as xs:string*
 ```
 Get names of all buckets.
 
-### example
-For an example se the [unit tests](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/bucket.xql)
+### Example
+For some examples see the [unit tests](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/bucket.xql)
