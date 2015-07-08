@@ -29,4 +29,4 @@ example design document:
  } } }
 ```
 
-dee [test script](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/designdocuments.xql)
+for an example read the [unit test](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/designdocuments.xql)
