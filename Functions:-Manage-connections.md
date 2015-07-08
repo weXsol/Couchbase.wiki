@@ -46,3 +46,6 @@ couchbase:shutdown()
 Shutdown all connections and the environment.
 
 > note: needs rework
+
+### Example
+For examples see the [junit test](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/connection.xql)
