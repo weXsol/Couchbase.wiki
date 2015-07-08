@@ -1,5 +1,3 @@
-### under development
-
 ```xquery
 couchbase:list-design-documents($clusterId as xs:string, 
   $bucketname as xs:string?) as xs:string*
@@ -30,3 +28,5 @@ example design document:
  "map": "function (doc, meta) { if (meta.type == \"json\") { emit(doc.city, doc.sales);  } else { emit([\"blob\"]);  } }"
  } } }
 ```
+
+dee [test script](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/designdocuments.xql)
