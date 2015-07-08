@@ -23,3 +23,6 @@ reduce | xs:boolean
 skip | xs:integer
 startkey | xs:string
 startkey_docid | xs:string
+
+### Examples
+For some examples see the [unit tests](https://github.com/dizzzz/Couchbase/blob/master/java/test/src/org/exist/couchbase/test/xquery/query.xql)
