@@ -36,3 +36,5 @@ let $close := couchbase:close($clusterId)
 
 return $results
 ```
+
+and a bit [more here](https://gist.github.com/martinesmann/6eb50d033436decdfe3c).
