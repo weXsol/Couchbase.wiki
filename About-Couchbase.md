@@ -1,3 +1,3 @@
-From [WikiPedia](https://en.wikipedia.org/wiki/Couchbase_Server)
+From [Wikipedia](https://en.wikipedia.org/wiki/Couchbase_Server)
 
 > Couchbase Server is an open-source, distributed (shared-nothing architecture) NoSQL document-oriented database that is optimized for interactive applications. These applications must serve many concurrent users by creating, storing, retrieving, aggregating, manipulating and presenting data. In support of these kinds of application needs, Couchbase is designed to provide easy-to-scale key-value or document access with low latency and high sustained throughput. It is designed to be clustered from a single machine to very large-scale deployments spanning many machines.
