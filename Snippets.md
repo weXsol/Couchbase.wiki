@@ -38,3 +38,35 @@ return $results
 ```
 
 and a bit [more here](https://gist.github.com/martinesmann/6eb50d033436decdfe3c).
+
+
+### JSON
+
+A good test sample:
+
+```json
+{
+    "firstName": "John",
+    "lastName": "Smith",
+    "age": 25,
+    "address": {
+        "streetAddress": "21 2nd Street",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10021"
+    },
+    "phoneNumber": [
+        {
+            "type": "home",
+            "number": "212 555-1234"
+        },
+        {
+            "type": "fax",
+            "number": "646 555-4567"
+        }
+    ],
+    "gender": {
+        "type": "male"
+    }
+}
+```
