@@ -4,7 +4,7 @@
 
 ```xquery
 couchbase:get($clusterId as xs:string, $bucket as xs:string?, 
-$documentName as xs:string) as xs:string?
+$documentName as xs:string) as map(*)?
 ```
 Retrieve document from bucket.
 
@@ -12,7 +12,7 @@ Retrieve document from bucket.
 
 ```xquery
 couchbase:insert($clusterId as xs:string, $bucket as xs:string?, 
-$documentName as xs:string, $payload as xs:string) as empty()
+$documentName as xs:string, $payload as map(*)) as map(*)
 ```
 Insert JSON formatted document into bucket.
 
@@ -20,7 +20,7 @@ Insert JSON formatted document into bucket.
 
 ```xquery
 couchbase:remove($clusterId as xs:string, $bucket as xs:string?, 
-$documentName as xs:string) as xs:string?
+$documentName as xs:string) as map(*)?
 ```
 Remove document from bucket.
 
@@ -28,7 +28,7 @@ Remove document from bucket.
 
 ```xquery
 couchbase:upsert($clusterId as xs:string, $bucket as xs:string?, 
-$documentName as xs:string, $payload as xs:string) as empty()
+$documentName as xs:string, $payload as map(*)) as map(*)
 ```
 Update existing document or insert as new document when not existent yet in bucket.
 
