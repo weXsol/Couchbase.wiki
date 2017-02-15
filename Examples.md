@@ -14,7 +14,8 @@ import module namespace couchbase = "http://exist-db.org/couchbase/db"
                                
 let $clusterId := couchbase:connect("couchbase://localhost")
                                
-return couchbase:n1ql($clusterId, "beer-sample", 'CREATE PRIMARY INDEX ON `beer-sample` USING GSI;";')
+return couchbase:n1ql($clusterId, "beer-sample", 
+       'CREATE PRIMARY INDEX ON `beer-sample` USING GSI;";')
 ```
 
 ### Execute simple query
@@ -30,7 +31,7 @@ import module namespace couchbase = "http://exist-db.org/couchbase/db"
 let $clusterId := couchbase:connect("couchbase://localhost")
                               
 return couchbase:n1ql($clusterId, "beer-sample", 
-'SELECT name FROM `beer-sample` WHERE  brewery_id ="mishawaka_brewing";')
+       'SELECT name FROM `beer-sample` WHERE  brewery_id ="mishawaka_brewing";')
 ```
 
 result:
