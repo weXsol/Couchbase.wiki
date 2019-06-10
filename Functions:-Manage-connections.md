@@ -8,6 +8,8 @@ couchbase:connect($connection as xs:string, $bucketPassword as xs:string) as xs:
 ```
 Connect to Couchbase server. Returns the identifier **clusterId** of the cluster connection, to be used in subsequent calls. The (not mandatory) password is used for document operations in the buckets.
 
+The Couchbase username is the same username from the XQuery context within eXist-db.  The user must be a member of either the `dba` or the `couchbase` groups within eXist-db.
+
 For performance reasons, the class `CouchbaseEnvironment` is used, as recommended in the [documentation](http://docs.couchbase.com/developer/java-2.1/managing-connections.html) (paragraph _Sharing Resources_).
 
 The `connection string` URL has the format of `<url scheme>://<hostname>:<portnr?`
