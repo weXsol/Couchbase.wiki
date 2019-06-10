@@ -1,1 +1,1 @@
-![eXist-db](http://exist-db.org/exist/apps/homepage/resources/img/existdb.gif) ![Couchbase](http://www.couchbase.com/sites/all/themes/nosql2/logo@2x.png)
+![eXist-db](http://exist-db.org/exist/apps/homepage/resources/img/existdb.gif) ![Couchbase](https://www.couchbase.com/webfiles/1556246140567/images/couchbase_logo.svg)
